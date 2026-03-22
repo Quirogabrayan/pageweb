@@ -1,0 +1,89 @@
+/* =========================
+   DASHBOARD CARD
+========================= */
+
+.dashboard-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Texto bienvenida */
+.welcome-text {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+.user-name {
+    font-weight: bold;
+    color: #0D47A1;
+}
+
+/* Estadísticas */
+.dashboard-stats {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 0;
+    text-align: center;
+}
+
+.dashboard-stats div {
+    flex: 1;
+}
+
+.dashboard-stats small {
+    display: block;
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.dashboard-stats span {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+/* Acciones rápidas */
+.dashboard-actions {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.dashboard-actions ul {
+    list-style: none;
+    padding: 0;
+}
+
+.dashboard-actions li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.dashboard-actions a {
+    text-decoration: none;
+    color: #1b1b1b;
+    font-weight: 500;
+}
+
+.dashboard-actions a:hover {
+    color: #0D47A1;
+}
+
+/* Botón logout personalizado */
+.btn-logout {
+    margin-top: 15px;
+    width: auto;
+    padding: 10px 20px;
+    border: 1px solid red;
+    background: transparent;
+    color: red;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-logout:hover {
+    background: red;
+    color: white;
+}
